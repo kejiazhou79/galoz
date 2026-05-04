@@ -1,0 +1,2 @@
+# galoz
+study AI 
